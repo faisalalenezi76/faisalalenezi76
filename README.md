@@ -4,14 +4,19 @@ I'm an **Information Systems student specializing in Cybersecurity** at **Prince
 
 I like understanding how systems are built so I can understand how to protect them. This GitHub collects my course projects and the things I build while learning.
 
-### 🔭 Featured project
+### 🔭 Featured projects
 
 **[Qahwa House Café: Full-Stack Web App](https://github.com/faisalalenezi76/web-development-project)**
 A café website with live menu search, online table reservations and a staff dashboard with full CRUD.
 Built with Node.js, Express, MySQL and Bootstrap, with parameterized SQL queries and server-side input validation. The README includes my own security review of the code.
 
+**[Secure Client–Server Messaging (Diffie-Hellman + RSA)](https://github.com/faisalalenezi76/encryption-project)**
+A Java client and server that agree on a shared secret with a Diffie-Hellman key exchange and send a message encrypted with RSA.
+The README walks through the protocol and has a threat analysis covering man-in-the-middle attacks, weak parameters, padding and unsafe deserialization, with how to fix each one.
+
 ### 🛠️ Tech I've worked with
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
