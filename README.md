@@ -1,0 +1,36 @@
+## Hi there 👋
+
+I'm an **Information Systems student specializing in Cybersecurity** at **Prince Sultan University** in Riyadh, Saudi Arabia.
+
+I like understanding how systems are built so I can understand how to protect them. This GitHub collects my course projects and the things I build while learning.
+
+### 🔭 Featured project
+
+**[Qahwa House Café: Full-Stack Web App](https://github.com/faisalalenezi76/web-development-project)**
+A café website with live menu search, online table reservations and a staff dashboard with full CRUD.
+Built with Node.js, Express, MySQL and Bootstrap, with parameterized SQL queries and server-side input validation. The README includes my own security review of the code.
+
+### 🛠️ Tech I've worked with
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### 🌱 Currently
+
+- Studying cybersecurity and information systems at Prince Sultan University
+- Working toward security certifications
+
+<!--
+  TO ADD LATER:
+  ### 📫 Connect with me
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+
+  ### 📜 Certifications
+  - Certification name (issuer, year)
+-->
