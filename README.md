@@ -1,20 +1,20 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d2e,100:00ff9c&height=200&section=header&text=Hi%2C%20I'm%20Faisal&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Information%20Systems%20%C2%B7%20Cybersecurity&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hi, I'm Faisal" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0820,50:3558df,100:ff3ec8&height=200&section=header&text=Hi%2C%20I'm%20Faisal&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Information%20Systems%20%C2%B7%20Cybersecurity&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hi, I'm Faisal" />
 </p>
 
-<!-- Typing line: bright green in dark mode, darker green in light mode -->
+<!-- Typing line: neon pink in dark mode, darker pink in light mode -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00FF9C&center=true&vCenter=true&width=620&lines=Information+Systems+student+%40+Prince+Sultan+University;Specializing+in+Cybersecurity+%F0%9F%94%90;I+build+systems+to+learn+how+to+protect+them;Java+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+HTML+%C2%B7+CSS" />
-    <img alt="Information Systems student specializing in Cybersecurity" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=0A7A50&center=true&vCenter=true&width=620&lines=Information+Systems+student+%40+Prince+Sultan+University;Specializing+in+Cybersecurity+%F0%9F%94%90;I+build+systems+to+learn+how+to+protect+them;Java+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+HTML+%C2%B7+CSS" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FF3EC8&center=true&vCenter=true&width=620&lines=Information+Systems+student+%40+Prince+Sultan+University;Specializing+in+Cybersecurity+%F0%9F%94%90;I+build+systems+to+learn+how+to+protect+them;Java+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+HTML+%C2%B7+CSS" />
+    <img alt="Information Systems student specializing in Cybersecurity" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=B0249A&center=true&vCenter=true&width=620&lines=Information+Systems+student+%40+Prince+Sultan+University;Specializing+in+Cybersecurity+%F0%9F%94%90;I+build+systems+to+learn+how+to+protect+them;Java+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+HTML+%C2%B7+CSS" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Riyadh%2C%20Saudi%20Arabia-0d1117?style=for-the-badge&logo=googlemaps&logoColor=00ff9c" alt="Riyadh, Saudi Arabia" />
-  <img src="https://img.shields.io/badge/Prince%20Sultan%20University-0d1117?style=for-the-badge&logo=googlescholar&logoColor=00ff9c" alt="Prince Sultan University" />
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff9c?style=for-the-badge&logo=shieldsdotio&logoColor=0d1117&labelColor=0d1117" alt="Focus: Cybersecurity" />
+  <img src="https://img.shields.io/badge/Riyadh%2C%20Saudi%20Arabia-0b0820?style=for-the-badge&logo=googlemaps&logoColor=ff3ec8" alt="Riyadh, Saudi Arabia" />
+  <img src="https://img.shields.io/badge/Prince%20Sultan%20University-0b0820?style=for-the-badge&logo=googlescholar&logoColor=ff3ec8" alt="Prince Sultan University" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-ff3ec8?style=for-the-badge&logo=shieldsdotio&logoColor=0b0820&labelColor=0b0820" alt="Focus: Cybersecurity" />
 </p>
 
 ---
@@ -65,10 +65,10 @@ public class Faisal {
 ### 🔭 Featured projects
 
 <p align="center">
-  <a href="https://github.com/faisalalenezi76/web-development-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=web-development-project&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&text_color=c9d1d9&border_color=1f6f4a&description_lines_count=3" alt="Qahwa House Café" width="49%" /></a>
-  <a href="https://github.com/faisalalenezi76/encryption-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=encryption-project&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&text_color=c9d1d9&border_color=1f6f4a&description_lines_count=3" alt="Encryption project" width="49%" /></a>
-  <a href="https://github.com/faisalalenezi76/hotel-booking-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=hotel-booking-system&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&text_color=c9d1d9&border_color=1f6f4a&description_lines_count=3" alt="Hotel booking system" width="49%" /></a>
-  <a href="https://github.com/faisalalenezi76/bst-text-search-index"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=bst-text-search-index&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&text_color=c9d1d9&border_color=1f6f4a&description_lines_count=3" alt="BST text search index" width="49%" /></a>
+  <a href="https://github.com/faisalalenezi76/web-development-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=web-development-project&bg_color=0b0820&title_color=ff3ec8&icon_color=00e5ff&text_color=c9d1d9&border_color=3558df&description_lines_count=3" alt="Qahwa House Café" width="49%" /></a>
+  <a href="https://github.com/faisalalenezi76/encryption-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=encryption-project&bg_color=0b0820&title_color=ff3ec8&icon_color=00e5ff&text_color=c9d1d9&border_color=3558df&description_lines_count=3" alt="Encryption project" width="49%" /></a>
+  <a href="https://github.com/faisalalenezi76/hotel-booking-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=hotel-booking-system&bg_color=0b0820&title_color=ff3ec8&icon_color=00e5ff&text_color=c9d1d9&border_color=3558df&description_lines_count=3" alt="Hotel booking system" width="49%" /></a>
+  <a href="https://github.com/faisalalenezi76/bst-text-search-index"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=bst-text-search-index&bg_color=0b0820&title_color=ff3ec8&icon_color=00e5ff&text_color=c9d1d9&border_color=3558df&description_lines_count=3" alt="BST text search index" width="49%" /></a>
 </p>
 
 <details>
@@ -93,17 +93,17 @@ public class Faisal {
 <!--
   TO ADD LATER:
   ### 📫 Connect with me
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0b0820?style=for-the-badge&logo=linkedin&logoColor=ff3ec8" alt="LinkedIn" /></a>
 
   ### 📜 Certifications
   - Certification name (issuer, year)
 -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=faisalalenezi76&label=Profile%20views&color=1f6f4a&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=faisalalenezi76&label=Profile%20views&color=b543c5&style=for-the-badge" alt="Profile views" />
 </p>
 
 <!-- Footer banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0b3d2e,100:0d1117&height=110&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3ec8,50:3558df,100:0b0820&height=110&section=footer" width="100%" alt="" />
 </p>
