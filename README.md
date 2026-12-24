@@ -14,9 +14,18 @@ Built with Node.js, Express, MySQL and Bootstrap, with parameterized SQL queries
 A Java client and server that agree on a shared secret with a Diffie-Hellman key exchange and send a message encrypted with RSA.
 The README walks through the protocol and has a threat analysis covering man-in-the-middle attacks, weak parameters, padding and unsafe deserialization, with how to fix each one.
 
+**[Paradise Hotel: Online Booking System](https://github.com/faisalalenezi76/hotel-booking-system)**
+A Python Flask and SQLite web app with registration, login, room booking and a role-protected admin dashboard.
+The README includes a security review covering password storage, session forgery, CSRF and input validation.
+
+**[Text Search Index Using a Binary Search Tree](https://github.com/faisalalenezi76/bst-text-search-index)**
+A Java search index built from scratch with a binary search tree and linked lists. It finds every file and line where a word appears, with complexity analysis.
+
 ### 🛠️ Tech I've worked with
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -24,6 +33,7 @@ The README walks through the protocol and has a threat analysis covering man-in-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### 🌱 Currently
