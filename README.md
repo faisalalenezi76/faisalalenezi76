@@ -1,63 +1,109 @@
-## Hi there 👋
+<!-- Header banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3d2e,100:00ff9c&height=200&section=header&text=Hi%2C%20I'm%20Faisal&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Information%20Systems%20%C2%B7%20Cybersecurity&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hi, I'm Faisal" />
+</p>
 
-I'm an **Information Systems student specializing in Cybersecurity** at **Prince Sultan University** in Riyadh, Saudi Arabia.
+<!-- Typing line: bright green in dark mode, darker green in light mode -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00FF9C&center=true&vCenter=true&width=620&lines=Information+Systems+student+%40+Prince+Sultan+University;Specializing+in+Cybersecurity+%F0%9F%94%90;I+build+systems+to+learn+how+to+protect+them;Java+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+HTML+%C2%B7+CSS" />
+    <img alt="Information Systems student specializing in Cybersecurity" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=0A7A50&center=true&vCenter=true&width=620&lines=Information+Systems+student+%40+Prince+Sultan+University;Specializing+in+Cybersecurity+%F0%9F%94%90;I+build+systems+to+learn+how+to+protect+them;Java+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+HTML+%C2%B7+CSS" />
+  </picture>
+</p>
 
-I like understanding how systems are built so I can understand how to protect them. This GitHub collects my course projects and the things I build while learning.
+<p align="center">
+  <img src="https://img.shields.io/badge/Riyadh%2C%20Saudi%20Arabia-0d1117?style=for-the-badge&logo=googlemaps&logoColor=00ff9c" alt="Riyadh, Saudi Arabia" />
+  <img src="https://img.shields.io/badge/Prince%20Sultan%20University-0d1117?style=for-the-badge&logo=googlescholar&logoColor=00ff9c" alt="Prince Sultan University" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff9c?style=for-the-badge&logo=shieldsdotio&logoColor=0d1117&labelColor=0d1117" alt="Focus: Cybersecurity" />
+</p>
 
-### 🔭 Featured projects
+---
 
-**[Qahwa House Café: Full-Stack Web App](https://github.com/faisalalenezi76/web-development-project)**
-A café website with live menu search, online table reservations and a staff dashboard with full CRUD.
-Built with Node.js, Express, MySQL and Bootstrap, with parameterized SQL queries and server-side input validation. The README includes my own security review of the code.
+### `$ whoami`
 
-**[Secure Client–Server Messaging (Diffie-Hellman + RSA)](https://github.com/faisalalenezi76/encryption-project)**
-A Java client and server that agree on a shared secret with a Diffie-Hellman key exchange and send a message encrypted with RSA.
-The README walks through the protocol and has a threat analysis covering man-in-the-middle attacks, weak parameters, padding and unsafe deserialization, with how to fix each one.
+```java
+public class Faisal {
+    String major      = "Information Systems";
+    String track      = "Cybersecurity";
+    String university = "Prince Sultan University, Riyadh";
 
-**[Paradise Hotel: Online Booking System](https://github.com/faisalalenezi76/hotel-booking-system)**
-A Python Flask and SQLite web app with registration, login, room booking and a role-protected admin dashboard.
-I then reviewed my own code and fixed what I found: password hashing, session forgery through a hard-coded key, CSRF and input validation. Each fix is documented and tested.
+    String[] languages = { "Java", "SQL", "JavaScript", "HTML", "CSS" };
+    String[] interests = { "Secure coding", "Cryptography", "Web security", "Databases" };
 
-**[Text Search Index Using a Binary Search Tree](https://github.com/faisalalenezi76/bst-text-search-index)**
-A Java search index built from scratch with a binary search tree and linked lists. It finds every file and line where a word appears, with complexity analysis.
+    String motto() {
+        return "Learn how a system is built, then learn how to protect it.";
+    }
+}
+```
+
+---
 
 ### 💻 Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+<p align="left">
+  <a href="#"><img src="https://skillicons.dev/icons?i=java,mysql,js,html,css&theme=dark" alt="Java, SQL, JavaScript, HTML, CSS" /></a>
+</p>
 
 ### 🧠 Skills
 
-- **Web development:** building full-stack sites with a front end, a REST API and a database
-- **Databases:** designing tables, writing SQL queries and keeping them safe from SQL injection
-- **Secure coding:** reviewing my own code for weaknesses such as weak passwords, CSRF and missing input checks, then fixing them
-- **Cryptography basics:** key exchange (Diffie-Hellman) and public-key encryption (RSA)
-- **Data structures:** binary search trees and linked lists, and how fast each operation is
+| | Skill | What I've done with it |
+|:-:|---|---|
+| 🌐 | **Web development** | Full-stack sites with a front end, a REST API and a database |
+| 🗄️ | **Databases** | Designing tables and writing SQL queries that are safe from SQL injection |
+| 🛡️ | **Secure coding** | Reviewing my own code for weaknesses (weak passwords, CSRF, missing input checks) and fixing them |
+| 🔑 | **Cryptography** | Key exchange with Diffie-Hellman and public-key encryption with RSA |
+| 🌳 | **Data structures** | Binary search trees and linked lists, with time complexity for each operation |
 
 ### 🛠️ Other tech I've worked with
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,flask,nodejs,express,bootstrap,sqlite,git,github&theme=dark" alt="Python, Flask, Node.js, Express, Bootstrap, SQLite, Git, GitHub" />
+</p>
+
+---
+
+### 🔭 Featured projects
+
+<p align="center">
+  <a href="https://github.com/faisalalenezi76/web-development-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=web-development-project&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&text_color=c9d1d9&border_color=1f6f4a&description_lines_count=3" alt="Qahwa House Café" width="49%" /></a>
+  <a href="https://github.com/faisalalenezi76/encryption-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=encryption-project&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&text_color=c9d1d9&border_color=1f6f4a&description_lines_count=3" alt="Encryption project" width="49%" /></a>
+  <a href="https://github.com/faisalalenezi76/hotel-booking-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=hotel-booking-system&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&text_color=c9d1d9&border_color=1f6f4a&description_lines_count=3" alt="Hotel booking system" width="49%" /></a>
+  <a href="https://github.com/faisalalenezi76/bst-text-search-index"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalalenezi76&repo=bst-text-search-index&bg_color=0d1117&title_color=00ff9c&icon_color=00d4ff&text_color=c9d1d9&border_color=1f6f4a&description_lines_count=3" alt="BST text search index" width="49%" /></a>
+</p>
+
+<details>
+<summary><b>🔎 What each project shows</b></summary>
+<br>
+
+- **☕ Qahwa House Café:** a full-stack web app with live menu search, table reservations and a staff dashboard. Built with Node.js, Express, MySQL and Bootstrap, using parameterized SQL and server-side validation. The README includes my own security review.
+- **🔐 Secure Client–Server Messaging:** a Java client and server that agree on a shared secret with Diffie-Hellman and send an RSA-encrypted message. The README has a threat analysis: man-in-the-middle, weak parameters, padding and unsafe deserialization.
+- **🏨 Paradise Hotel:** a Flask and SQLite booking site with a role-protected admin dashboard. I reviewed my own code and fixed what I found: password hashing, session forgery through a hard-coded key, CSRF and input validation, all documented and tested.
+- **🌳 BST Text Search Index:** a Java search index built from scratch with a binary search tree and linked lists. It finds every file and line where a word appears.
+
+</details>
+
+---
 
 ### 🌱 Currently
 
-- Studying cybersecurity and information systems at Prince Sultan University
-- Working toward security certifications
+- [x] Studying Information Systems with a Cybersecurity track at Prince Sultan University
+- [x] Publishing my course projects with security reviews
+- [ ] Earning security certifications *(in progress)*
 
 <!--
   TO ADD LATER:
   ### 📫 Connect with me
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn" /></a>
 
   ### 📜 Certifications
   - Certification name (issuer, year)
 -->
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=faisalalenezi76&label=Profile%20views&color=1f6f4a&style=for-the-badge" alt="Profile views" />
+</p>
+
+<!-- Footer banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0b3d2e,100:0d1117&height=110&section=footer" width="100%" alt="" />
+</p>
