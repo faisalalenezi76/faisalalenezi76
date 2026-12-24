@@ -16,7 +16,7 @@ The README walks through the protocol and has a threat analysis covering man-in-
 
 **[Paradise Hotel: Online Booking System](https://github.com/faisalalenezi76/hotel-booking-system)**
 A Python Flask and SQLite web app with registration, login, room booking and a role-protected admin dashboard.
-The README includes a security review covering password storage, session forgery, CSRF and input validation.
+I then reviewed my own code and fixed what I found: password hashing, session forgery through a hard-coded key, CSRF and input validation. Each fix is documented and tested.
 
 **[Text Search Index Using a Binary Search Tree](https://github.com/faisalalenezi76/bst-text-search-index)**
 A Java search index built from scratch with a binary search tree and linked lists. It finds every file and line where a word appears, with complexity analysis.
